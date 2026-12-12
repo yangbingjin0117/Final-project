@@ -1,13 +1,12 @@
-# Decoding Biological 0s and 1s: Simulating the Collins Genetic Toggle Switch
+# Simulating the Collins Bistable Genetic Toggle Switch via Python
 
 ## About Me
 I am a freshman learning how Python and mathematical modeling can be used to explore biological systems and dynamical behaviors.
 
 ## My Question
-How do two mutually repressing proteins form a bistable genetic switch with cellular memory?
-
+How do two mutually repressing proteins form a bistable genetic switch with cellular memory through nonlinear negative feedback loops?
 ## My Dataset
-This **simulated dataset** (`data/toggle_switch_data.csv`) is generated using Euler's method from the Collins genetic toggle switch differential equations (*Modeling Life*, Chapter 3.5). It contains time steps and protein concentrations (`R` and `C`) under two different initial conditions.
+教科書Garfinkel, A., Shevtsov, J., & Guo, Y. (2017). Modeling Life: The Mathematics of Biological Systems. Springer. (Chapter 3.5: Basins of Attraction – The Collins Genetic Toggle Switch, pp. 154–155)
 
 ## Python Tools
 - Python
