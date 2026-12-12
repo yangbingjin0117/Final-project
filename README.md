@@ -59,7 +59,7 @@ I learned how to simulate nonlinear differential equations with Euler's method, 
 
 The submitted notebook is available here:
 
-[Open My Jupyter Notebook](請貼上您的_Google_Drive_分享連結)
+[Open My Jupyter Notebook](https://drive.google.com/drive/folders/11Vvmu6e2KWaU7CxnHchHrER0AI7_TQW1?usp=drive_link)
 
 > Make sure the Google Drive sharing setting is **Anyone with the link → Viewer** so the notebook can be opened by your instructor.
 
